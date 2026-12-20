@@ -58,3 +58,66 @@ body {
     flex-direction: column;
     gap: 30px;
 }
+.day-night {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: #000012;
+    border-radius: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    justify-content: center;
+    gap: 5px;
+    margin-top: auto;
+}
+
+.theme-select {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    width: 56px;
+    height: 30px;
+    padding: 3px;
+    border-radius: 999px;
+    background: #2b2942;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+    transform: scale(0.9);
+    transform-origin: center;
+}
+
+.theme-select input {
+    display: none;
+}
+
+.toggle-thumb {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #fff;
+    transition: transform 0.25s ease;
+}
+
+.theme-select:has(input:checked) {
+    background: #635fc7;
+}
+
+.theme-select:has(input:checked) .toggle-thumb {
+    transform: translateX(26px);
+}
+
+.hide-sidebar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    .hide-label {
+        color: #828fa3;
+        font-size: 16px;
+        font-weight: bold;
+    }
+}

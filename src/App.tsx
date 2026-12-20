@@ -2,6 +2,8 @@ import './App.css'
 
 import BoardSelect from "./shared/BoardSelect/BoardSelect.tsx"
 
+import { Sun, Moon, EyeOff } from 'lucide-react';
+
 export default function App() {
 
   return (
@@ -21,6 +23,18 @@ export default function App() {
               <BoardSelect label={"+Create New Board"} secondary={true}/>
             </div>
           </div>
+          <div className="day-night">
+            <Sun color="#828fa3" fill="#828fa3" size={26} />
+            <label className="theme-select">
+              <input type="checkbox" />
+              <span className="toggle-thumb" />
+            </label>
+            <Moon color="#828fa3" fill="#828fa3" size={26} />
+          </div>
+          <button className="hide-sidebar">
+            <EyeOff color="#828fa3" size={26} />
+            <span className="hide-label">Hide Sidebar</span>
+          </button>
         </aside>
         <div className="main-container">
           <div className="header">
