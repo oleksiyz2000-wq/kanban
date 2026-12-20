@@ -1,0 +1,16 @@
+.board-select {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    color: #606876;
+    cursor: pointer;
+
+    .select-label {
+        font-size: 17px
+    }
+}
+
+.board-select__secondary {
+    color: #514F8B;
+}
